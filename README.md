@@ -1,16 +1,36 @@
-## Hi there 👋
+# いっせー / taxi208
 
-<!--
-**taxi208/taxi208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pythonで「業務の手間を減らす自動化ツール」を作りながら、来年中のエンジニア転職を目指しています。  
+売上データの集計・可視化・レポート生成・通知・ログ管理・定期実行までを一気通貫で自動化する構成を学習・実装しています。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✅ できること（概要）
+- **Python**：pandasでデータ集計、matplotlib / Plotlyで可視化
+- **自動化**：複数スクリプトの連携実行、ログ出力、通知処理
+- **Web**：Flaskによるミニアプリ（テンプレート／ルーティング）
+- **CI/CD**：GitHub Actionsを使った定期実行（スケジューリング）
+
+---
+
+## ⭐ まず見てほしい（代表作）
+### Python Sales Automation System（売上レポート自動化）
+売上CSVをもとに、  
+**集計 → グラフ生成 → HTMLレポート → Slack通知 → ログ管理 → 定期自動実行**  
+までを一貫して自動化した、業務想定のPythonポートフォリオです。
+
+👉 リポジトリはこちら  
+https://github.com/taxi208/python-practice
+
+---
+
+## 🧱 学習スタイル
+- 小さく作る → 動かす → 改善 → GitHubに残す
+- エラーも「再現・原因・対策」を記録して資産化
+- ChatGPTを活用しながら、理解ベースで実装
+
+---
+
+## 🎯 目標
+- 来年中にエンジニア転
+
