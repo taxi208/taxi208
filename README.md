@@ -33,4 +33,9 @@ https://github.com/taxi208/python-practice
 
 ## 🎯 目標
 - 来年中にエンジニア転
+  
+- ## 📝 発信・活動ログ
+- note｜タクシー×副業×AIの実体験ログ  
+  https://note.com/hearty_myrtle618
+
 
